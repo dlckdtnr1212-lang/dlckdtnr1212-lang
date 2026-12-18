@@ -14,45 +14,47 @@
 
 ## Featured Projects | 주요 프로젝트
 
-### 🧹 JY File Cleaner
+### 🧹 JY File Cleaner — v2.0 정식판
 
-**무료 한글 Windows 통합 파일 분석·정리 프로그램 (v2.0 Beta)**
+**개인 및 업무용 무료 한글 Windows 통합 파일 관리 프로그램**
 
-- 디스크·파일 정리와 대용량 파일·폴더 TOP 20
-- SHA-256 중복 파일 및 유사 사진 탐색
-- 다운로드 정리, 파일명 변경, 이미지 변환, EXIF 확인
-- 폴더·ZIP 비교 및 보호 규칙을 적용한 정리 흐름
-- Windows 10 64비트에서 Candidate 50 실사용 확인 · Python 설치 불필요
+- 통합 대시보드, 디스크·파일 정리, 대용량 파일·폴더 TOP 20
+- SHA-256 중복 파일 정밀 탐색 및 dHash 유사 사진 비교
+- 다운로드 스마트 정리, 파일명 일괄 변경, 이미지 변환·크기 조정, EXIF 확인
+- 폴더·ZIP 비교, 작업 전 시뮬레이션 및 파일 보호 규칙
+- Windows 10 x64 실행 검증 · Python 별도 설치 불필요
 
-[프로그램 소개](https://github.com/dlckdtnr1212-lang/JY-File-Cleaner) · [v2.0 Beta 다운로드](https://github.com/dlckdtnr1212-lang/JY-File-Cleaner/releases/tag/v2.0-beta) · [오류 제보](https://github.com/dlckdtnr1212-lang/JY-File-Cleaner/issues)
+[프로그램 소개](https://github.com/dlckdtnr1212-lang/JY-File-Cleaner) · [v2.0 정식판 다운로드](https://github.com/dlckdtnr1212-lang/JY-File-Cleaner/releases/tag/v2.0) · [오류 제보](https://github.com/dlckdtnr1212-lang/JY-File-Cleaner/issues)
 
-### 🎮 RAID Champion DB
+### 🛠️ ALTools Ad Blocker — v2.0.1.14 정식판
 
-**RAID: Shadow Legends 전투 분석 및 챔피언 데이터 관리 프로그램**
+**무료 Windows용 알약·알툴즈 팝업 관리 유틸리티**
 
-- 데몬로드 전투 분석 및 시뮬레이션
-- 챔피언 능력치와 장비 정보 관리
-- 전투 결과 비교 및 팀 구성 분석
-- 한국어 Windows 데스크톱 프로그램
-- 무료 베타 버전 공개
+- 대상 우측 하단 팝업 감지 및 정상 닫기 요청
+- 백그라운드 감시, 트레이 관리, 자동시작 및 처리 기록
+- 보안 관련 알림도 닫힐 수 있으므로 알약 본체에서 보안 상태를 직접 확인해야 합니다.
 
-[프로젝트 보기](https://github.com/dlckdtnr1212-lang/RAID-Champion-DB)
+[프로그램 소개](https://github.com/dlckdtnr1212-lang/ALTools-Ad-Blocker) · [v2.0.1.14 정식판 다운로드](https://github.com/dlckdtnr1212-lang/ALTools-Ad-Blocker/releases/tag/v2.0.1.14)
 
-### 🛠️ ALTools Ad Blocker
+### 🌐 RSL Helper Korean Patch — v4.2 최종판
 
-**Windows용 ALTools 광고 팝업 차단 유틸리티**
+**RSL Helper 비공식 한국어 패치**
 
-- 특정 광고 팝업 프로세스 감시 및 종료
-- 백그라운드 자동 실행
-- 가벼운 Windows 유틸리티
+- RSL Helper V9.38.1.2485 기준, 언어 항목 4,340개 대조·번역·검수
+- 한국어 언어파일 자동 복원 및 RSL Helper 연동 실행
 
-[프로젝트 보기](https://github.com/dlckdtnr1212-lang/ALTools-Ad-Blocker)
+[프로그램 소개](https://github.com/dlckdtnr1212-lang/RSL-Helper-Korean-Patch) · [v4.2 최종판 다운로드](https://github.com/dlckdtnr1212-lang/RSL-Helper-Korean-Patch/releases/tag/v4.2)
 
-### 🌐 RSL Helper Korean Patch
+### 🎮 RAID Champion DB — v1.0.0-beta.30.8
 
-**RSL Helper 한국어 패치 프로젝트**
+**RAID: Shadow Legends 무료 한국어 Windows 전투 분석 및 챔피언 관리 프로그램**
 
-[프로젝트 보기](https://github.com/dlckdtnr1212-lang/RSL-Helper-Korean-Patch)
+- 챔피언 1,049명 데이터베이스, 보유 챔피언 관리 및 팀 구성
+- 데몬로드·히드라·키메라 전투 분석 및 실전 기록 비교
+- 데몬로드 행동 순서 분석, 프로그램·게임 데이터 자동 업데이트
+- 공개 베타판으로 전투 분석 결과는 실제 게임과 완전히 일치함을 보장하지 않습니다.
+
+[프로그램 소개](https://github.com/dlckdtnr1212-lang/RAID-Champion-DB) · [beta.30.8 다운로드](https://github.com/dlckdtnr1212-lang/RAID-Champion-DB/releases/tag/v1.0.0-beta.30.8)
 
 ---
 
